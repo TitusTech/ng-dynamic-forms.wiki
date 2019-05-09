@@ -41,3 +41,9 @@ npm publish ./dist/@ng-dynamic-forms/ui-primeng/
 > ```
 > npm publish
 > ```
+
+# Dependencies
+In the dependent project run:
+```
+npm --registry http://58.69.174.15:8185/nexus/content/repositories/npm-internal/ install
+```
