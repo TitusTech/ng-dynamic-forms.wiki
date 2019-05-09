@@ -1,7 +1,7 @@
 # Set up environment
 Create `~/.npmrc` with the following content:
 ```
-registry=http://58.69.174.15:8185/nexus/content/repositories/npm-all/
+registry=http://58.69.174.15:8185/nexus/content/repositories/npm-internal/
 
 init.author.name = Titus Global Tech
 
